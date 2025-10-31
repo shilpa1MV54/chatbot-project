@@ -16,4 +16,7 @@ vectorstore/
 *.pkl
 *.bin
 *.index
+# Ignore vector DB and data
+data/
+*.pdf
 
