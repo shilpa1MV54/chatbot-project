@@ -9,5 +9,11 @@ __pycache__/
 *.bin
 *.pkl
 *.h5
-
+# ignore vector DB
+db/
+vectorstore/
+*.faiss
+*.pkl
+*.bin
+*.index
 
